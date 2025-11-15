@@ -1,0 +1,119 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JB|ENGG.</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/609cf0ec75.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <section class="sub-header3">
+        <nav>
+            
+        <div class="nav-links",class="nav-bar">
+    <ul>
+    <li> <a href="webdesign.html"><strong> HOME </strong></a></li>
+    <li> <a href="About.html"><strong> ABOUT </strong></a></li>
+    <li> <a href="Course.html"><strong> COURSES</strong></a></li>
+    <li> <a href="Blog.html"><strong> BLOG</strong></a></li>
+    <li> <a href="Contact.html"><strong> CONTACT </strong></a></li>
+    
+        </ul>
+        </div>
+        </nav>
+
+               <h1>Contact Us</h1>
+   </section>
+
+<!-------------Contact us ----------->
+<section class="location">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d462549.2462717335!2d75.35843512933995!3d19.87616507586569!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd6b9e1a7fc7d45%3A0x2da2ab34b51b0be8!2sJyotinagar%2C%20Aurangabad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1658357628241!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</section>
+<section class="contact-us">
+    <div class="row">
+        <div class="contact-col">
+            
+            <div>
+            <i class="fa fa-home"> </i>
+                <span>
+                    <h5>JB E20 2ST,United Kingdom</h5>
+                    <p>JB University, L-8, texas, fedrik road, london 431001</p>
+                </span>
+            </div>
+
+                <div>
+
+                <i class="fa fa-phone"> </i>
+                    <span>
+                        <h5>0240 648 1000</h5>
+                        <p>Monday to Saturday,10AM to 5PM</p>
+                    </span>
+                </div>
+
+                <div>
+
+                    <i class="fa fa-envelope"> </i>
+                        <span>
+                            <h5>jayudict@gmail.com</h5>
+                            <p>Email us your query</p>
+                        </span>
+                    </div>
+                    </div>
+    <div class="contact-col">
+
+        <form action="connect.php" method="post">
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <input type="email" name="email" placeholder="Enter your email address" required>
+            <input type="text"  name="subject" placeholder="Enter your subject" required>
+            <textarea type="text" name="message" placeholder="Message" required> </textarea>
+             <input type="submit" class="hero-btn red-btn" value="Send Message">
+                
+        </form>
+    </div>
+    </div>
+    <script src="https://smtpjs.com/v3/smtp.js"> </script>
+    <script>
+
+      function sendEmail()
+      {
+        Email.send({
+            Host : "smtp.gmail.com",
+            Username : "jayudict@gmail.com",
+            Password : "password",
+            To : 'jayudict@gmail.com',
+            From : document.getElementById("email").value,
+            Subject : "New Contact Form Enquiry",
+            Body : "And this is the body"
+        }).then (
+          message => alert(message)
+        );
+      }
+
+    </script>
+    </section>
+
+
+
+
+ <!----------------Footer---------->
+
+
+ <section class="footer">
+
+    <h4> ABOUT  US</h4>
+    <P> We are devoted to extensively impart education and enable the students to stand on their own, <br>strongly believing that “Literary education is of no value if it is not able to build up a sound character.”</P>
+            <div class="icons">
+            <a href="https://www.facebook.com/jay.beedkar.7?mibextid=ZbWKwL"> <i class="fa fa-facebook"> </i> </a>
+            <a href="https://x.com/artisticcreator?t=IbYkmSg_ZQuAZa1ZPH_nZQ&s=09"> <i class="fa fa-twitter"> </i> </a>
+            <a href="https://www.instagram.com/__jay08__"> <i class="fa fa-instagram" aria-hidden="true"></i> </a>
+            <a href="https://www.linkedin.com/in/jay-beedkar?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"> <i class="fa fa-linkedin"></i> </a>
+            </div>   
+            <p> Made<i class="fa fa-heart-o"></i> by Jay Beedkar</p>
+  
+  </section>
+
+
+</body>
+</html>
